@@ -17,3 +17,4 @@ jobs:
         with:
           name: rerollauto-jar
           path: build/libs/*.jar
+          .github/workflows/build.yml
